@@ -1,0 +1,25 @@
+{
+  "name": "medisos-backend",
+  "version": "1.0.0",
+  "description": "Backend server for MediSOS profile management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "axios": "^1.10.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "python-shell": "^5.0.0",
+    "together-ai": "^0.16.0",
+    "twilio": "^5.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

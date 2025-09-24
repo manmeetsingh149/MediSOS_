@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased font-['Poppins'];
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-emergency-red hover:bg-emergency-red-dark text-white font-bold py-2 px-4 rounded transition-colors;
+  }
+
+  .hero-gradient {
+    @apply bg-gradient-to-br from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800;
+  }
+
+  .glow-effect {
+    @apply relative;
+  }
+
+  .glow-effect::after {
+    content: '';
+    @apply absolute inset-0 rounded-full bg-emergency-red/20 blur-xl -z-10;
+  }
+} 
