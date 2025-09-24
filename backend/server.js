@@ -23,14 +23,14 @@ const PROFILE_FILE = path.join(__dirname, 'profile.json');
 const LOCATION_FILE = path.join(__dirname, 'location.json');
 
 // Twilio configuration
-const accountSid = '***REMOVED***';
-const authToken = '18369d306af962c2a13220b8b703e9c0';
-const twilioPhoneNumber = '+18316036958';
+const accountSid = process.env.TWILIO_ACCOUNT_SID;
+const authToken = process.env.TWILIO_AUTH_TOKEN;
+const twilioPhoneNumber = process.env.TWILIO_PHONE_NUMBER;
 const client = twilio(accountSid, authToken);
 
 // Initialize Together.ai client
 const together = new Together({
-  apiKey: 'cf2d7c0cc2bc9af1ad77c3ed65dfa6cc7795fc41503a1ac64a8e9f3d742a6728'
+  apiKey: process.env.TOGETHER_API_KEY
 });
 
 // Add rate limiting for Nominatim
