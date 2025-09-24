@@ -10,7 +10,7 @@ import os
 print(f"[DEBUG] Running make_call.py from: {os.path.abspath(__file__)}")
 
 # ---------- Twilio Credentials ----------
-TWILIO_ACCOUNT_SID = '***REMOVED***'
+TWILIO_ACCOUNT_SID = 'AC8fa32356af1ae67482c2c68a0a02467e'
 TWILIO_AUTH_TOKEN = '18369d306af962c2a13220b8b703e9c0'
 TWILIO_PHONE_NUMBER = '+13074174899'    # Your Twilio number
 TO_PHONE_NUMBER = '+918920230448'       # Your verified/personal number

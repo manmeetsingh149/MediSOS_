@@ -2,7 +2,7 @@ const fs = require('fs');
 const twilio = require('twilio');
 
 // Twilio credentials (use the same as in your backend)
-const accountSid = '***REMOVED***';
+const accountSid = 'AC8fa32356af1ae67482c2c68a0a02467e';
 const authToken = '18369d306af962c2a13220b8b703e9c0';
 const twilioPhoneNumber = '+13074174899'; // Your Twilio number
 const toPhoneNumber = '+918920230448';   // Destination number
